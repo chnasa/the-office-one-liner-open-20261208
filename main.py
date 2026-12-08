@@ -9,7 +9,7 @@ import os
 
 ENTRY = (
     "Our stapler has jammed on the same page 14 times this week, and each "
-    "time Dave from accounts blames the staples, the paper, and the "
+    "time Dave from accounts blames the staples and the "
     "alignment of the planets before admitting he loaded it backwards in "
     "March."
 )
