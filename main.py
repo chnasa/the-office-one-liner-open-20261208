@@ -10,8 +10,8 @@ import os
 ENTRY = (
     "Our stapler has jammed 14 times this week, and each "
     "time Dave from accounts blames the staples and the "
-    "alignment of the planets before admitting it has been "
-    "empty since March and he was just pressing it for luck."
+    "alignment of the planets before admitting he loaded "
+    "it backwards in March."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
